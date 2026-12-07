@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -14,7 +13,7 @@
 
   <meta
     name="description"
-    content="Discover ZISTWAR. Explore independent documentary work, interviews and selected physical products through occasional shop openings."
+    content="Discover ZISTWAR. Explore independent documentary work, audio, video and selected physical products through occasional shop openings."
   >
 
   <meta name="author" content="ZISTWAR">
@@ -22,13 +21,9 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <meta name="googlebot" content="index, follow">
-
   <meta name="bingbot" content="index, follow">
-
   <meta name="referrer" content="strict-origin-when-cross-origin">
-
   <meta name="theme-color" content="#ffffff">
-
   <meta name="color-scheme" content="light">
 
   <link rel="canonical" href="https://zistwar.com/">
@@ -53,19 +48,15 @@
     href="/favicon-16x16.png"
   >
 
-  <link
-    rel="apple-touch-icon"
-    href="/apple-touch-icon.png"
-  >
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <link rel="manifest" href="/site.webmanifest">
 
   <!-- ==========================================
-       OPEN GRAPH / FACEBOOK / WHATSAPP
+       OPEN GRAPH
   =========================================== -->
 
   <meta property="og:type" content="website">
-
   <meta property="og:site_name" content="ZISTWAR">
 
   <meta
@@ -75,28 +66,19 @@
 
   <meta
     property="og:description"
-    content="Explore ZISTWAR. Documentary, interviews and selected products."
+    content="Explore ZISTWAR. Audio, video and selected products."
   >
 
   <meta property="og:url" content="https://zistwar.com/">
-
   <meta property="og:locale" content="en_US">
 
-  <!-- Optional sharing image. Use a real ZISTWAR visual. -->
   <meta
     property="og:image"
     content="https://zistwar.com/images/zistwar-social.jpg"
   >
 
-  <meta
-    property="og:image:width"
-    content="1200"
-  >
-
-  <meta
-    property="og:image:height"
-    content="630"
-  >
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <meta
     property="og:image:alt"
@@ -116,7 +98,7 @@
 
   <meta
     name="twitter:description"
-    content="Explore ZISTWAR. Documentary, interviews and selected products."
+    content="Explore ZISTWAR. Audio, video and selected products."
   >
 
   <meta
@@ -139,7 +121,7 @@
       "@type": "ImageObject",
       "url": "https://zistwar.com/images/logo.png"
     },
-    "description": "ZISTWAR is an independent undertaking encompassing documentary work, interviews and occasional selected physical product sales."
+    "description": "ZISTWAR is an independent undertaking encompassing documentary work, audio, video and occasional selected physical product sales."
   }
   </script>
 
@@ -184,7 +166,7 @@
   </script>
 
   <!-- ==========================================
-       PERFORMANCE & DESIGN
+       DESIGN
   =========================================== -->
 
   <style>
@@ -243,7 +225,6 @@
       letter-spacing: -2.5px;
 
       color: #202020;
-
       line-height: 1;
     }
 
@@ -290,14 +271,14 @@
       padding: 65px 5%;
     }
 
-    /* TWO EQUAL DESTINATIONS */
+    /* THREE EQUAL DESTINATIONS */
 
     .destinations {
       width: 100%;
-      max-width: 1000px;
+      max-width: 1100px;
 
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
 
       gap: 20px;
     }
@@ -324,14 +305,41 @@
       border-color: #d5d5d0;
     }
 
+    /* ICON DESTINATION CONTENT */
+
     .destination-content {
       padding: 30px;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      gap: 22px;
+    }
+
+    .destination-icon {
+      width: 35px;
+      height: 35px;
+
+      stroke: #252525;
+      fill: none;
+
+      stroke-width: 1.35;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+
+      transition: transform 0.25s ease;
+    }
+
+    .destination:hover .destination-icon {
+      transform: translateY(-3px);
     }
 
     .destination h2 {
-      font-size: 23px;
-      font-weight: 400;
-      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
       line-height: 1.4;
 
       color: #252525;
@@ -339,11 +347,9 @@
 
     .destination .explore {
       display: block;
-      margin-top: 22px;
 
-      font-size: 10px;
-      font-weight: 500;
-      letter-spacing: 2px;
+      font-size: 15px;
+      font-weight: 400;
 
       color: #999999;
 
@@ -403,12 +409,21 @@
       }
 
       .destination {
-        min-height: 210px;
+        min-height: 170px;
+      }
+
+      .destination-content {
+        gap: 14px;
+      }
+
+      .destination-icon {
+        width: 30px;
+        height: 30px;
       }
 
       .destination h2 {
-        font-size: 21px;
-        letter-spacing: 2.5px;
+        font-size: 11px;
+        letter-spacing: 2px;
       }
 
       footer {
@@ -483,20 +498,33 @@
       aria-label="ZISTWAR destinations"
     >
 
-      <!-- DOCUMENTARY -->
+      <!-- AUDIO -->
 
       <a
-        href="/documentary/"
+        href="https://audio.zistwar.com/"
         class="destination"
-        aria-label="Explore ZISTWAR documentary work"
+        aria-label="Explore ZISTWAR audio"
       >
 
         <div class="destination-content">
 
-          <h2>DOCUMENTARY</h2>
+          <svg
+            class="destination-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path d="M2 10v4"></path>
+            <path d="M6 6v12"></path>
+            <path d="M10 3v18"></path>
+            <path d="M14 7v10"></path>
+            <path d="M18 5v14"></path>
+            <path d="M22 10v4"></path>
+          </svg>
 
-          <span class="explore">
-            EXPLORE ↗
+          <h2>AUDIO</h2>
+
+          <span class="explore" aria-hidden="true">
+            ↗
           </span>
 
         </div>
@@ -504,20 +532,68 @@
       </a>
 
 
-      <!-- INTERVIEWS -->
+      <!-- DEAF -->
 
       <a
-        href="/interviews/"
+        href="https://deaf.zistwar.com/"
         class="destination"
-        aria-label="Explore ZISTWAR interviews"
+        aria-label="Explore ZISTWAR deaf content"
       >
 
         <div class="destination-content">
 
-          <h2>INTERVIEWS</h2>
+          <svg
+            class="destination-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path d="M3 10a9 9 0 0 1 18 0c0 4-3 5-4 8"></path>
+            <path d="M8 10a4 4 0 0 1 8 0c0 2-2 3-3 5"></path>
+            <path d="M10 20c.5 1.2 1.2 2 2 2s1.5-.8 2-2"></path>
+            <path d="M12 10v1"></path>
+          </svg>
 
-          <span class="explore">
-            EXPLORE ↗
+          <h2>DEAF</h2>
+
+          <span class="explore" aria-hidden="true">
+            ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- VIDEO -->
+
+      <a
+        href="https://video.zistwar.com/"
+        class="destination"
+        aria-label="Explore ZISTWAR video"
+      >
+
+        <div class="destination-content">
+
+          <svg
+            class="destination-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <rect
+              x="3"
+              y="5"
+              width="13"
+              height="14"
+              rx="1"
+            ></rect>
+
+            <path d="m16 10 5-3v10l-5-3"></path>
+          </svg>
+
+          <h2>VIDEO</h2>
+
+          <span class="explore" aria-hidden="true">
+            ↗
           </span>
 
         </div>
