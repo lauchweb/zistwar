@@ -9,19 +9,19 @@
   </url>
 
   <url>
-    <loc>https://zistwar.com/shop/</loc>
+    <loc>https://shop.zistwar.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zistwar.com/documentary/</loc>
+    <loc>https://documentary.zistwar.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zistwar.com/interviews/</loc>
+    <loc>https://interviews.zistwar.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
